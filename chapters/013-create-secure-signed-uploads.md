@@ -28,7 +28,6 @@ function buildAvatarUploadParams(authenticatedUserId, timestamp) {
   return {
     timestamp,
     public_id: `profiles/${authenticatedUserId}/avatar`,
-    resource_type: "image",
     upload_preset: "profile-photo-signed",
   };
 }
@@ -55,7 +54,7 @@ function createAvatarSignature(authenticatedUserId) {
     timestamp,
     signature,
     apiKey: process.env.CLOUDINARY_API_KEY,
-    cloudName: process.env.CLOUDINARY_CLOUD_NAME,
+    cloudName: process.env.CLOUDINARY_CLOUD_NAME,`r`n    resourceType: "image",
     params: paramsToSign,
   };
 }
@@ -65,7 +64,7 @@ Only return the API key, cloud name, signature, timestamp, and required permitte
 
 ## Browser uses the signed values
 
-The browser receives a short-lived response from the application server, then adds the selected file and signed fields to its upload request. It does not generate the signature.
+The browser receives a short-lived response from the application server, then adds the selected file and signed fields to its upload request. It does not generate the signature. The resource type selects the upload endpoint path and is not part of the signed parameter object.
 
 ```js
 async function requestUploadAuthorization() {
@@ -96,7 +95,7 @@ function createUploadForm(file, signed) {
 }
 ```
 
-The example shows the data flow, not a complete network request. Use the supported client SDK or request format for your application. Do not let the browser add extra signed parameters after authorization is created.
+The example shows the data flow, not a complete network request. Use the supported client SDK or request format for your application, selecting the upload endpoint with `signed.resourceType`. Do not let the browser add extra signed parameters after authorization is created.
 
 ## Avoid signing arbitrary input
 
@@ -153,7 +152,6 @@ function createRestrictedAvatarAuthorization(userId, cloudinary, env) {
   const params = {
     timestamp,
     public_id: `profiles/${userId}/avatar`,
-    resource_type: "image",
     upload_preset: "profile-photo-signed",
   };
 
@@ -164,7 +162,7 @@ function createRestrictedAvatarAuthorization(userId, cloudinary, env) {
 
   return {
     apiKey: env.CLOUDINARY_API_KEY,
-    cloudName: env.CLOUDINARY_CLOUD_NAME,
+    cloudName: env.CLOUDINARY_CLOUD_NAME,`r`n    resourceType: "image",
     timestamp,
     signature,
     params,
@@ -181,4 +179,5 @@ Call this function only after authenticating the user. Its `userId` argument mus
 - The server must authenticate and authorize before signing.
 - Derive resource type, folder, and public ID from server policy.
 - Do not sign arbitrary client-supplied values or expose the secret.
+
 
