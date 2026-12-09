@@ -181,3 +181,4 @@ Call this function only after authenticating the user. Its `userId` argument mus
 - The server must authenticate and authorize before signing.
 - Derive resource type, folder, and public ID from server policy.
 - Do not sign arbitrary client-supplied values or expose the secret.
+
