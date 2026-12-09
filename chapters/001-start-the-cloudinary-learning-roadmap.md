@@ -56,7 +56,7 @@ A file name and a public ID are related ideas, but they are not always identical
 A delivery URL contains a cloud environment, an asset type, optional transformation instructions, and the asset identifier. The exact URL is covered later. For now, notice the idea:
 
 ```text
-https://res.cloudinary.com/demo/image/upload/w_320/products/blue-backpack.jpg
+[delivery host]/[cloud name]/image/upload/[transformation]/[public ID].[format]
 ```
 
 Read it as: deliver an image from the `demo` environment, transform it to a width of 320, and locate it by its public ID. This is only a shape example. A real application uses its own environment and asset identifier.
@@ -172,3 +172,4 @@ The application stores an identifier and a delivery address that it needs. It do
 - Public IDs help applications refer to assets consistently.
 - Browsers handle the interface, servers protect business rules and secrets, and the media service stores and delivers assets.
 - Practice with safe sample files and a development environment before changing production data.
+
