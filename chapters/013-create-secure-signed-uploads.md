@@ -54,7 +54,8 @@ function createAvatarSignature(authenticatedUserId) {
     timestamp,
     signature,
     apiKey: process.env.CLOUDINARY_API_KEY,
-    cloudName: process.env.CLOUDINARY_CLOUD_NAME,`r`n    resourceType: "image",
+    cloudName: process.env.CLOUDINARY_CLOUD_NAME,
+    resourceType: "image",
     params: paramsToSign,
   };
 }
@@ -162,7 +163,8 @@ function createRestrictedAvatarAuthorization(userId, cloudinary, env) {
 
   return {
     apiKey: env.CLOUDINARY_API_KEY,
-    cloudName: env.CLOUDINARY_CLOUD_NAME,`r`n    resourceType: "image",
+    cloudName: env.CLOUDINARY_CLOUD_NAME,
+    resourceType: "image",
     timestamp,
     signature,
     params,
@@ -179,5 +181,6 @@ Call this function only after authenticating the user. Its `userId` argument mus
 - The server must authenticate and authorize before signing.
 - Derive resource type, folder, and public ID from server policy.
 - Do not sign arbitrary client-supplied values or expose the secret.
+
 
 
