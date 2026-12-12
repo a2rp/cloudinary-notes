@@ -244,3 +244,7 @@ You are ready to build a small integration when you can explain and demonstrate:
 - Validate inputs and test both accepted and rejected cases.
 - Use provided solution patterns as a starting point and adapt them to the installed SDK version.
 - Apply the self-check before building or releasing a Cloudinary integration.
+
+## References
+
+- [Cloudinary documentation](https://cloudinary.com/documentation)

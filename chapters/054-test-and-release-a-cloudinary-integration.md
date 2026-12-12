@@ -193,3 +193,7 @@ Call this guard before any upload or delete request. Use separate test credentia
 - Test denial cases, failures, visual output, and accessibility.
 - Clean up test assets even when assertions fail.
 - Release in stages with a rollback and monitoring plan.
+
+## References
+
+- [Cloudinary Node.js integration](https://cloudinary.com/documentation/node_integration)

@@ -272,3 +272,7 @@ A separate authorized worker can verify references, destroy the asset, and mark 
 - Validate file contents beyond the browser's file picker hints.
 - Keep assets private and pending until review approves them.
 - Design cleanup and deletion as deliberate workflows, not blind client commands.
+
+## References
+
+- [Cloudinary client-side uploading](https://cloudinary.com/documentation/client_side_uploading)

@@ -356,3 +356,7 @@ Keep the selected lesson's title visible beside the player so the user can confi
 - Use HLS or DASH for suitable long-form playback, and progressive delivery for simple short clips.
 - Add responsive layout, keyboard controls, and clear error states.
 - Connect caption files to the player and verify playback instead of assuming they are active.
+
+## References
+
+- [Cloudinary video transformations](https://cloudinary.com/documentation/video_transformation)

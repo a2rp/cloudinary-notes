@@ -345,3 +345,7 @@ Add a `category` string to each gallery item. In a larger interface, include key
 - Handle missing assets and empty collections clearly.
 - Review crop quality across real images and screen sizes.
 - Keep private delivery authorization on the server.
+
+## References
+
+- [Cloudinary responsive images](https://cloudinary.com/documentation/responsive_html)

@@ -159,3 +159,7 @@ This controlled set improves consistency. Compare its image quality and transfer
 - Match image size to the display and choose responsive video delivery appropriately.
 - Limit eager derivatives and duplicated transformation patterns.
 - Review account reports, investigate spikes by metric, and verify plan-specific usage rules.
+
+## References
+
+- [Cloudinary image optimization](https://cloudinary.com/documentation/image_optimization)

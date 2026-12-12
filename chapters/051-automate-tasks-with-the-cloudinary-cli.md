@@ -165,3 +165,7 @@ Run it only after configuring the intended product environment. Review the retur
 - Keep credentials in a protected local or server configuration.
 - Use help output to confirm command syntax and options.
 - Inspect targets and test before running destructive or large batch operations.
+
+## References
+
+- [Cloudinary CLI](https://cloudinary.com/documentation/cloudinary_cli)

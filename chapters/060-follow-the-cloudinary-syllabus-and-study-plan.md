@@ -170,3 +170,7 @@ This helper makes omissions visible, but a passing checklist does not replace a 
 - Complete the three capstones in sequence and review the solved exercises.
 - Keep test and production environments separate.
 - Finish with a release checklist that covers permissions, safety, performance, testing, and rollback.
+
+## References
+
+- [Cloudinary documentation](https://cloudinary.com/documentation)

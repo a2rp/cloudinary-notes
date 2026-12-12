@@ -169,3 +169,7 @@ The server log should retain safe diagnostic details for developers, while the b
 - Verify resource type, delivery type, public ID, and account environment.
 - Simplify transformations and search expressions to isolate failures.
 - Separate CDN/browser cache issues from upload failures.
+
+## References
+
+- [Cloudinary troubleshooting](https://cloudinary.com/documentation/troubleshooting)

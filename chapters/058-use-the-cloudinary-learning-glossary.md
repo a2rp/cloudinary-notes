@@ -225,3 +225,7 @@ For larger text, consider word boundaries so a short term does not accidentally 
 - Signatures, versions, backups, and invalidation are separate concepts.
 - A webhook is an asynchronous notification, and pagination uses API-provided cursors.
 - Use the detailed chapters for full procedures and the glossary for quick reminders.
+
+## References
+
+- [Cloudinary documentation](https://cloudinary.com/documentation)
