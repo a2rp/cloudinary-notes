@@ -141,3 +141,7 @@ The helper removes duplicate and invalid widths. Its caller still needs to choos
 - Keep candidate sets small and based on real layouts.
 - Use art direction when the composition itself changes.
 - Browser selection depends on layout and device, so test at multiple widths.
+
+## References
+
+- [Cloudinary responsive images](https://cloudinary.com/documentation/responsive_images)

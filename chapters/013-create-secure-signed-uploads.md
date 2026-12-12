@@ -184,3 +184,7 @@ Call this function only after authenticating the user. Its `userId` argument mus
 
 
 
+
+## References
+
+- [Cloudinary authenticated uploads](https://cloudinary.com/documentation/upload_images#authenticated_requests)

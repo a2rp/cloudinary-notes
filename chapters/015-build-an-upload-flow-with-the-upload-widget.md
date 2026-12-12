@@ -181,3 +181,7 @@ The server should still validate the asset before making important application d
 - Use a server signature when uploads need account-specific authorization.
 - Handle success, error, and close events separately.
 - Verify uploaded assets before associating them with important records.
+
+## References
+
+- [Cloudinary Upload Widget](https://cloudinary.com/documentation/upload_widget)

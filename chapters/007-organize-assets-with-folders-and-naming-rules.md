@@ -171,3 +171,7 @@ This helper creates predictable IDs for a known collection. If users can add or 
 - Use stable internal record identifiers rather than names that can change.
 - Treat folders, public IDs, tags, and metadata as related but distinct tools.
 - Choose replacement behavior deliberately and save the final returned ID.
+
+## References
+
+- [Cloudinary asset folders](https://cloudinary.com/documentation/folder_modes)

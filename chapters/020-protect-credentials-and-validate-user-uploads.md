@@ -179,3 +179,7 @@ This helper assumes `userId` is taken from verified server authentication state.
 - Build upload parameters from server-controlled policy.
 - Protect private assets with access rules and application authorization.
 - Return clear user messages without exposing secrets or internal details.
+
+## References
+
+- [Cloudinary security](https://cloudinary.com/documentation/security)

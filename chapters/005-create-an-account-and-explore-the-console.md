@@ -162,3 +162,7 @@ This check does not print secret values. It reports only which configuration nam
 - Store secrets on the server and outside Git.
 - Use safe practice assets and a development environment when learning account controls.
 - Rotate any credential that has been exposed.
+
+## References
+
+- [Cloudinary console](https://cloudinary.com/documentation/cloudinary_console)

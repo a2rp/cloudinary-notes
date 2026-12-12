@@ -169,3 +169,7 @@ The caller must still authenticate the user, validate the file, and decide wheth
 - Raw documents are not automatically private.
 - Extensions and MIME values are not proof of file contents.
 - Validate uploads on the server and use access rules appropriate to the information.
+
+## References
+
+- [Cloudinary upload parameters](https://cloudinary.com/documentation/upload_parameters)

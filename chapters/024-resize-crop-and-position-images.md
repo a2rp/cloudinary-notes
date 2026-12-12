@@ -154,3 +154,7 @@ The card crop provides consistent tiles. The detail variant keeps the whole imag
 - Fit preserves the full composition but may leave unused space.
 - Gravity controls the crop's focal point.
 - Coordinate transformed dimensions with the HTML and CSS layout.
+
+## References
+
+- [Cloudinary resize and crop](https://cloudinary.com/documentation/image_transformations#resizing_and_cropping)

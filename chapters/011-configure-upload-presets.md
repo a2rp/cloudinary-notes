@@ -160,3 +160,7 @@ The helper chooses from a fixed allowlist. It does not let the browser choose a 
 - Unsigned presets are visible to client code, so constrain them carefully.
 - Signed flows let a server authorize a specific upload without revealing the secret.
 - Configure rules for the actual feature, test both accepted and rejected files, and keep environments separate.
+
+## References
+
+- [Cloudinary upload presets](https://cloudinary.com/documentation/upload_presets)

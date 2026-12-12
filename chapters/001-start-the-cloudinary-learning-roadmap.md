@@ -173,3 +173,7 @@ The application stores an identifier and a delivery address that it needs. It do
 - Browsers handle the interface, servers protect business rules and secrets, and the media service stores and delivers assets.
 - Practice with safe sample files and a development environment before changing production data.
 
+
+## References
+
+- [Cloudinary documentation](https://cloudinary.com/documentation)

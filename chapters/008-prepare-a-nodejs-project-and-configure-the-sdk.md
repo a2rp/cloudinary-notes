@@ -193,3 +193,7 @@ The function returns the values for server-side configuration and reports only v
 - Configure the SDK in one module and reuse that client.
 - Confirm package API syntax against the version installed in the project.
 - Rotate credentials that have been exposed.
+
+## References
+
+- [Cloudinary Node.js SDK](https://cloudinary.com/documentation/node_integration)

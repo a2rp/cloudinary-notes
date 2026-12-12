@@ -204,3 +204,7 @@ The result contains the asset identifier, resource type, and dimensions. Extra p
 - An asset has identifiers and metadata that help the application manage it.
 - Choose upload methods based on authorization and risk.
 - Never rely on a public ID alone to protect sensitive content.
+
+## References
+
+- [Cloudinary documentation](https://cloudinary.com/documentation)

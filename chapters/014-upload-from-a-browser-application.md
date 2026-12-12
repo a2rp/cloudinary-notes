@@ -202,3 +202,7 @@ The caller can update a progress bar with the callback and show a success messag
 - Send the file and exactly the fields authorized by the server.
 - Let the browser set multipart boundaries and use real upload progress events.
 - A successful response, not just 100 percent transferred, confirms upload completion.
+
+## References
+
+- [Cloudinary client-side uploading](https://cloudinary.com/documentation/client_side_uploading)

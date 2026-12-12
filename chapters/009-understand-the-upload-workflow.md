@@ -193,3 +193,7 @@ The reducer centralizes allowed state changes. A UI can render a progress indica
 - Keep private credentials on the server.
 - Use explicit upload states and show accurate progress.
 - Design retries, duplicates, and database failures deliberately.
+
+## References
+
+- [Cloudinary upload API](https://cloudinary.com/documentation/image_upload_api_reference)

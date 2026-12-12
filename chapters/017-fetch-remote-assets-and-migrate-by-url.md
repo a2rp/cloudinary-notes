@@ -158,3 +158,7 @@ async function importRemoteImage(source, recordId, cloudinary) {
 - Use trusted sources and encode remote addresses with a supported builder.
 - Never let a server fetch arbitrary user-supplied locations without safeguards.
 - Track every migration item so retries do not lose or duplicate successful work.
+
+## References
+
+- [Cloudinary fetch remote images](https://cloudinary.com/documentation/fetch_remote_images)

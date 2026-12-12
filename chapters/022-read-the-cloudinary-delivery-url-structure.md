@@ -143,3 +143,7 @@ This structured object is easier to validate and test than a manually concatenat
 - Public IDs and file formats are different parts of the address.
 - Versioning and invalidation matter when replacing assets.
 - Use a URL builder instead of concatenating untrusted strings.
+
+## References
+
+- [Cloudinary delivery URL structure](https://cloudinary.com/documentation/image_transformations#delivery_url_structure)

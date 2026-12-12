@@ -152,3 +152,7 @@ The threshold and chunk size are examples. Add authorization, file type checks, 
 - Upload completion and processing readiness are separate states.
 - Store a stable asset ID and only the useful technical metadata.
 - Choose privacy rules before collecting personal recordings.
+
+## References
+
+- [Cloudinary video upload](https://cloudinary.com/documentation/video_upload)

@@ -189,3 +189,7 @@ The function explicitly chooses the fields to keep. Even if an unexpected proper
 - Public IDs, captions, tags, context, and structured metadata have separate purposes.
 - Store metadata that supports a real search or application decision.
 - Client-side checks help users, but server-side rules must protect the application.
+
+## References
+
+- [Cloudinary assets](https://cloudinary.com/documentation/asset_management)

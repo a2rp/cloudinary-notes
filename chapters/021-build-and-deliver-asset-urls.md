@@ -169,3 +169,7 @@ The component can use `src`, `width`, and `height`, while the caller provides me
 - One original can serve multiple page sizes.
 - Add meaningful alternative text and dimensions to rendered images.
 - Keep private secrets out of browser code and protect sensitive assets with access rules.
+
+## References
+
+- [Cloudinary image and video URLs](https://cloudinary.com/documentation/image_transformations)

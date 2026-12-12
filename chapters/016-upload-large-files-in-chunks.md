@@ -137,3 +137,7 @@ The threshold and chunk size are examples. Confirm the account's limits and the 
 - Select the upload method and resource type explicitly.
 - Show truthful progress and distinguish transfer from processing.
 - Design retry and duplicate behavior before large uploads fail in production.
+
+## References
+
+- [Cloudinary upload API reference](https://cloudinary.com/documentation/image_upload_api_reference#chunked_asset_upload)

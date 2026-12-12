@@ -192,3 +192,7 @@ If an image endpoint unexpectedly returns a raw asset, the function rejects it i
 - Images, video and audio, and raw files may use different processing paths.
 - Public or restricted delivery should be chosen from access needs, not file extension.
 - Validate the returned resource type before saving the asset reference.
+
+## References
+
+- [Cloudinary asset types](https://cloudinary.com/documentation/upload_parameters#resource_type)

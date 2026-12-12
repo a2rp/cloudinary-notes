@@ -144,3 +144,7 @@ This function expects trusted, verified event data. It does not prove authentici
 - Client checks improve feedback but are not security controls.
 - Verify results on the server before associating them with users or showing them publicly.
 - Monitor abuse and keep unreviewed submissions separate from approved content.
+
+## References
+
+- [Cloudinary client-side uploading](https://cloudinary.com/documentation/client_side_uploading)

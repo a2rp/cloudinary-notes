@@ -153,3 +153,7 @@ The function permits lowercase letters, numbers, and internal hyphens. Adjust th
 - Public IDs should follow a stable naming policy.
 - Store the source asset reference and create size-specific delivery variants when possible.
 - Treat access control separately from identifiers and folder organization.
+
+## References
+
+- [Cloudinary URLs and public IDs](https://cloudinary.com/documentation/image_upload_api_reference#public_id)

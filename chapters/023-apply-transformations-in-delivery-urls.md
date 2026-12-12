@@ -148,3 +148,7 @@ The caller chooses from a small set of trusted presets. It cannot request an arb
 - Transformation chains apply actions in an order that can affect the visual result.
 - Prefer reusable presets over scattered magic values.
 - Limit arbitrary transformation choices when they can create cost or abuse concerns.
+
+## References
+
+- [Cloudinary image transformations](https://cloudinary.com/documentation/image_transformations)

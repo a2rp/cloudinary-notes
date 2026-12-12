@@ -196,3 +196,7 @@ The helper takes a trusted user ID, fixes the resource type to image, and return
 - Treat automatic detection as a convenience, not a replacement for validation.
 - Return a small allowlisted response to the browser.
 - Keep credentials server-side and handle temporary files and errors safely.
+
+## References
+
+- [Cloudinary Node.js upload](https://cloudinary.com/documentation/node_image_and_video_upload)
