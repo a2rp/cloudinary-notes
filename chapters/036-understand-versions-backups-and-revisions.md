@@ -150,3 +150,7 @@ This function creates an audit record, not a backup. The media system must separ
 - Backup features and retention depend on account configuration.
 - Verify restore procedures and keep application records synchronized.
 - Audit logs describe operations; they do not preserve the original file bytes.
+
+## References
+
+- [Cloudinary backup and versioning](https://cloudinary.com/documentation/backup_and_versioning)

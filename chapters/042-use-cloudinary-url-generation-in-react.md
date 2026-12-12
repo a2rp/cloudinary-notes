@@ -231,3 +231,7 @@ The caller should provide a valid image public ID. Add an accessible text descri
 - Reuse transformation helpers for consistent visual output.
 - Add useful alternative text and dimensions to rendered images.
 - Choose lazy loading and crop behavior based on the image's role and content.
+
+## References
+
+- [Cloudinary React SDK](https://cloudinary.com/documentation/react_integration)

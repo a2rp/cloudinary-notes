@@ -171,3 +171,7 @@ Check that the original recording is at least 65 seconds long. For a real podcas
 - Supported conversions, trimming, volume settings, and waveform generation can help build an audio experience.
 - Validate the output format and listen to transformed audio.
 - A waveform is not a substitute for accessible text or captions.
+
+## References
+
+- [Cloudinary audio transformations](https://cloudinary.com/documentation/audio_transformations)

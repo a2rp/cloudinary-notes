@@ -139,3 +139,7 @@ The application exposes three known styles rather than letting an untrusted visi
 - Use CSS when an effect belongs only to a page element.
 - Order transformation steps deliberately and test them with representative assets.
 - Keep contrast and content readability in mind.
+
+## References
+
+- [Cloudinary image transformations](https://cloudinary.com/documentation/image_transformations)

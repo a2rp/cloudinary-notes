@@ -145,3 +145,7 @@ The component should use the returned options with a trusted URL builder. For pr
 - Strict transformation settings require careful inventory and testing.
 - Transformation controls and access controls solve different problems.
 - Signing secrets must remain server-side.
+
+## References
+
+- [Cloudinary security](https://cloudinary.com/documentation/security)

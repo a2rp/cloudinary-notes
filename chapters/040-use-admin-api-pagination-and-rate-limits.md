@@ -184,3 +184,7 @@ Call this function from an authenticated server route, validate the caller's per
 - Reset pagination when filters change.
 - Respect rate limits, use bounded backoff, and make long jobs resumable.
 - A cursor does not grant permission to access an asset library.
+
+## References
+
+- [Cloudinary Admin API](https://cloudinary.com/documentation/admin_api)

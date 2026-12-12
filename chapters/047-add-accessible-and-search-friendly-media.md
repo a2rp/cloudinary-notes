@@ -164,3 +164,7 @@ For a decorative image, provide an empty `imageAlt`. For meaningful media, ensur
 - Keep controls keyboard-operable and avoid unexpected autoplay.
 - Reserve layout space and choose responsive loading behavior.
 - Descriptive metadata helps people understand content but does not guarantee search ranking.
+
+## References
+
+- [Cloudinary image SEO](https://cloudinary.com/documentation/seo_friendly_assets)

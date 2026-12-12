@@ -196,3 +196,7 @@ In production, ensure the queue write is durable and deduplicate repeated event 
 - Preserve the raw body when the verifier requires it and use the correct signing key.
 - Make processing idempotent and queue durable work before acknowledging success.
 - Validate event types and fields instead of blindly executing payload instructions.
+
+## References
+
+- [Cloudinary notifications](https://cloudinary.com/documentation/notifications)

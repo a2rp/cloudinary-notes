@@ -147,3 +147,7 @@ The caller should pass useful alt text based on the image's purpose. The fallbac
 - Reserve layout space with dimensions and provide appropriate alt text.
 - Lazy-load below-the-fold media, not automatically every image.
 - Keep loading priority limited to the content that matters immediately.
+
+## References
+
+- [Cloudinary responsive HTML images](https://cloudinary.com/documentation/responsive_html)

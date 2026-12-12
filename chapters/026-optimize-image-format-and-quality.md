@@ -129,3 +129,7 @@ The dimensions match a 4:3 card. If a different page has a different layout, cre
 - Preserve transparency and text clarity when choosing output format and compression.
 - Combine size, crop, format, and quality based on the actual component.
 - Measure both file size and appearance across representative media.
+
+## References
+
+- [Cloudinary image optimization](https://cloudinary.com/documentation/image_optimization)

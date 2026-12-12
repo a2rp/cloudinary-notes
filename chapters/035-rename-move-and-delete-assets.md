@@ -186,3 +186,7 @@ Before exposing this function, check that the caller can edit the record. In a p
 - Check references and authorization before deleting assets.
 - Use soft deletion and audit logging when recovery or traceability matters.
 - Cache invalidation has limits and cannot remove copies already downloaded elsewhere.
+
+## References
+
+- [Cloudinary Admin API](https://cloudinary.com/documentation/admin_api)

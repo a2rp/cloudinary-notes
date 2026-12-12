@@ -191,3 +191,7 @@ Use the summary in an admin report and retain the underlying item records so fai
 - Make batch jobs resumable, observable, and safe to retry.
 - Validate asset details and access rules after upload.
 - Switch traffic gradually and retain source files until acceptance.
+
+## References
+
+- [Cloudinary migration guide](https://cloudinary.com/documentation/migrate_to_cloudinary)

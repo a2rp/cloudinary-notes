@@ -216,3 +216,7 @@ Expose this function only through a server endpoint protected for authorized sta
 - Request small pages and return only the fields required by the interface.
 - Validate filters instead of trusting arbitrary client search expressions.
 - Plan for pagination, API limits, and clear failure behavior.
+
+## References
+
+- [Cloudinary Admin API search](https://cloudinary.com/documentation/admin_api#search)

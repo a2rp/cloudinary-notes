@@ -206,3 +206,7 @@ The API secret never leaves this route. Add rate limits and validate the user's 
 - Never expose the API secret.
 - Keep signed parameters identical between signature generation and the request.
 - API, delivery URL, and notification signatures have different purposes.
+
+## References
+
+- [Cloudinary authenticated requests](https://cloudinary.com/documentation/authentication_signatures)

@@ -183,3 +183,7 @@ In a real server route, first confirm `selectedTags` is an array of strings and 
 - Establish naming rules and validate values before saving them.
 - Keep business data in the application database when that database owns the information.
 - Metadata changes belong behind authorized server operations.
+
+## References
+
+- [Cloudinary upload parameters](https://cloudinary.com/documentation/upload_parameters)

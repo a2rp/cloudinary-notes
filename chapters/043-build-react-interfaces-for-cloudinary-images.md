@@ -260,3 +260,7 @@ Validate that `photos` is an array and that each item has a stable `id`, valid p
 - Provide stable keys, descriptive alt text, and dimensions.
 - Add a fallback for failed image requests.
 - Presentation components do not replace server-side authorization.
+
+## References
+
+- [Cloudinary React SDK](https://cloudinary.com/documentation/react_integration)

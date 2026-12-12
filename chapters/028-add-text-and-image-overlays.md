@@ -125,3 +125,7 @@ The state is selected from a fixed map. For user-provided text, do not concatena
 - Use HTML for dynamic, meaningful text whenever possible.
 - Validate overlay text and styles rather than accepting arbitrary transformation strings.
 - Test overlays across varied image shapes and sizes.
+
+## References
+
+- [Cloudinary overlays](https://cloudinary.com/documentation/layers)

@@ -192,3 +192,7 @@ Load the adaptive streaming module in a modular installation. Test the asset, pl
 - Short clips often work well with progressive delivery; long videos may benefit from adaptive streaming.
 - Prepare streams ahead of playback when startup delay is unacceptable.
 - Add captions and avoid mixing progressive breakpoints with HLS or DASH sources.
+
+## References
+
+- [Cloudinary video player](https://cloudinary.com/documentation/video_player)

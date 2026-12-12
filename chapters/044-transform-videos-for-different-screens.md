@@ -188,3 +188,7 @@ Review the crop for each clip and use an alternative transformation when automat
 - Use named layout choices and validate media IDs.
 - Add posters, controls, and captions for a usable video interface.
 - A transformed file is not the same as adaptive bitrate streaming.
+
+## References
+
+- [Cloudinary video transformations](https://cloudinary.com/documentation/video_transformation)

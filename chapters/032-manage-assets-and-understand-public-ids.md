@@ -245,3 +245,7 @@ Call this function only from a trusted server route after checking that the sign
 - Save stable asset identifiers in application data and generate delivery URLs as needed.
 - Keep secrets and administrative operations on a trusted server.
 - Design for renamed, deleted, missing, and inaccessible assets.
+
+## References
+
+- [Cloudinary asset management](https://cloudinary.com/documentation/asset_management)

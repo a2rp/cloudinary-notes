@@ -142,3 +142,7 @@ The incoming limit controls the stored dimensions. Eager transformations create 
 - On-demand transforms are flexible but may need processing on their first request.
 - Asynchronous eager work needs a processing state and a verified completion signal.
 - Limit eager versions to variants your application will use.
+
+## References
+
+- [Cloudinary upload transformations](https://cloudinary.com/documentation/eager_and_incoming_transformations)

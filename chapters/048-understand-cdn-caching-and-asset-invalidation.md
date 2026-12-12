@@ -141,3 +141,7 @@ Save the returned current version in the application record and generate deliver
 - Use the current version from an upload response to generate a fresh URL.
 - Request invalidation when old CDN copies need to be cleared, but allow time for propagation.
 - Invalidation cannot erase copies already downloaded or held outside the CDN.
+
+## References
+
+- [Cloudinary CDN and caching](https://cloudinary.com/documentation/invalidate_cached_media_assets_on_the_cdn)

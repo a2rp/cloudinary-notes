@@ -137,3 +137,7 @@ An even safer application API can accept an internal option such as `"card"` and
 - Test a definition against varied assets before changing a production name.
 - A transformation name does not provide privacy or user authorization.
 - Map application choices to a small allowlist of approved recipes.
+
+## References
+
+- [Cloudinary named transformations](https://cloudinary.com/documentation/named_transformations)

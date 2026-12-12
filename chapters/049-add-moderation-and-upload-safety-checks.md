@@ -169,3 +169,7 @@ Call this only after validating the notification signature or authenticating the
 - Restrict unsigned presets and never treat their names as secrets.
 - Keep pending files out of public lists until policy approves them.
 - Verify moderation notifications and audit the final decision.
+
+## References
+
+- [Cloudinary image moderation](https://cloudinary.com/documentation/image_moderation)

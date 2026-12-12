@@ -161,3 +161,7 @@ async function getDocumentDelivery(req, res) {
 - Check authorization on the server before creating a protected delivery result.
 - Keep signing secrets out of client code and public repositories.
 - Account for expiration, caching, URL sharing, and downloaded copies.
+
+## References
+
+- [Cloudinary access control](https://cloudinary.com/documentation/control_access_to_media)
